@@ -22,3 +22,8 @@ console.log(a)
 console.log("hellow world")
 console.warn("hellow world")
 console.error("hellow world")
+console.info("hellow world")
+
+
+console.table({ user:"Amar Pathade"});
+
